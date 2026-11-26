@@ -29,8 +29,9 @@
     "typescript"
   ],
   "license": "MIT",
-  "author": "ckgiri",
-  "homepage": "https://github.com/ckgiri/quizzo#readme",
+  "author": "CK Giri <ckgdev@gmail.com>",
+  "funding": "https://github.com/ckgiri/quizzo?sponsor=1",
+  "homepage": "https://github.com/ckgiri/quizzo",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ckgiri/quizzo.git"
